@@ -1,0 +1,247 @@
+:root {
+    --areia: #EAE5DC;
+    --carmim: #9E1B1E;
+    --barro: #5C3A28;
+    --preto: #141212;
+    --dourado: #C59B47;
+    --magenta: #D83A6F;
+    --folhagem: #213822;
+    --petroleo: #0f2124;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--areia);
+    color: var(--preto);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.container {
+    max-width: 1120px;
+    margin: 24px auto;
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.topo {
+    background-color: var(--preto);
+    color: var(--areia);
+    padding: 14px 20px;
+    border-bottom: 3px solid var(--dourado);
+}
+
+.topo-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.marca {
+    color: var(--dourado);
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    font-size: 1.05rem;
+}
+
+.navegacao {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.navegacao a {
+    color: var(--areia);
+    text-decoration: none;
+    padding: 4px 6px;
+    border-radius: 4px;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.navegacao a:hover {
+    color: var(--preto);
+    background-color: var(--dourado);
+}
+
+.hero {
+    background-color: var(--petroleo);
+    color: var(--areia);
+    border: 1px solid var(--barro);
+    border-radius: 8px;
+    padding: 28px;
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.hero-texto {
+    text-align: center;
+}
+
+.hero-texto h1 {
+    font-size: 1.5rem;
+    letter-spacing: 0.06em;
+    color: var(--dourado);
+    margin-bottom: 10px;
+}
+
+.hero-texto p {
+    max-width: 540px;
+    margin: 0 auto 18px;
+    color: var(--areia);
+}
+
+.hero-acoes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.tag-ilustracao {
+    background-color: var(--areia);
+    color: var(--barro);
+    border: 1px dashed var(--dourado);
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+}
+
+.btn-primario {
+    background-color: var(--carmim);
+    color: var(--areia);
+    text-decoration: none;
+    padding: 9px 16px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-primario:hover {
+    background-color: var(--magenta);
+    transform: translateY(-1px);
+}
+
+.hero-midia {
+    background-color: var(--areia);
+    border: 1px solid var(--dourado);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.hero-midia img {
+    height: 180px;
+}
+
+.hero-midia figcaption {
+    padding: 8px 12px;
+    font-size: 0.82rem;
+    text-align: center;
+    background-color: var(--barro);
+    color: var(--areia);
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.card {
+    background-color: var(--areia);
+    border: 1px solid var(--barro);
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    border-color: var(--dourado);
+    box-shadow: 0 8px 20px rgba(20, 18, 18, 0.16);
+}
+
+.card img {
+    height: 170px;
+}
+
+.card-corpo {
+    padding: 14px;
+    text-align: center;
+    background-color: var(--areia);
+    border-top: 2px solid var(--dourado);
+}
+
+.card-corpo h2 {
+    font-size: 1rem;
+    color: var(--carmim);
+    margin-bottom: 4px;
+}
+
+.card-corpo p {
+    font-size: 0.85rem;
+    color: var(--barro);
+}
+
+.secao-dupla {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.painel {
+    background-color: var(--areia);
+    border: 1px solid var(--barro);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+}
+
+.painel h2 {
+    font-size: 1rem;
+    letter-spacing: 0.06em;
+    color: var(--carmim);
+}
+
+.subinfo {
+    font-size: 0.85rem;
+    color: var(--folhagem);
+    font-weight: 700;
+    margin: 4px 0 14px;
+}
+
+.lista-horarios {
+    list-style: none;
+    text-align: left

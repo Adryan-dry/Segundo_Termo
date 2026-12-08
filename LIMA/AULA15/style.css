@@ -1,0 +1,10 @@
+.link-ant {
+    text-decoration: none;
+    list-style: none;
+    border: 1px solid rgb(49, 6, 86);
+    border-radius: 120px;
+    background-color: rgb(8, 3, 69);
+    color: white;
+    padding: 8px;
+    margin: 23px
+}
