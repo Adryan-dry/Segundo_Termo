@@ -1,6 +1,5 @@
 const fs = require("node:fs");
 const path = require("node:path");
-
 const arquivo = path.join(__dirname, "materiais.json");
 
 const texto = fs.readFileSync(arquivo, "utf8");
