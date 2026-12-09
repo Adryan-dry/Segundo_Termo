@@ -2,8 +2,9 @@ const nome = "Mouse";
 const quantidade = 40;
 const entrada = "3";
 const preco = 45.00;
-const total = quantidade * preco
+const total = quantidade * preco;
+const estoqueAtualizado = quantidade + Number(entrada);
 console.log(nome);
 console.log(quantidade + entrada);
-console.log(quantidade +Number(entrada));
-console.log(`Nome: ${nome} | Quantidade: ${quantidade} | Total: R$ ${total}`);
+console.log(estoqueAtualizado);    
+console.log(`Nome: ${nome} | Quantidade: ${quantidade} | Total: R$ ${total.toFixed(2)}`);
